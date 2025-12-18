@@ -1,0 +1,69 @@
+ .counter-box {
+     width: 300px;
+     padding: 28px;
+     background-color: #121212;
+     border-radius: 14px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+     text-align: center;
+     margin: 60px auto;
+     font-family: 'Inter', sans-serif;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+
+ }
+
+ .counter-heading {
+     color: #eaeaea;
+     font-size: 22px;
+     font-weight: 500;
+     margin-bottom: 16px;
+ }
+
+ .counter-number {
+     width: 80px;
+     background-color: #ffffff;
+     font-size: 48px;
+     border-radius: 10px;
+     font-weight: 600;
+     color: #000000;
+     margin: 20px auto 28px;
+
+     box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.25),
+         inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+ }
+
+
+ .counter-controls {
+     display: flex;
+     gap: 14px;
+ }
+
+ .counter-btn-primary,
+ .counter-btn-secondary {
+     width: 100px;
+     padding: 10px 0;
+     font-size: 15px;
+     border-radius: 10px;
+     border: 1px solid white;
+     cursor: pointer;
+     transition: background 0.2s ease;
+ }
+
+ .counter-btn-primary {
+     background-color: #1f1f1f;
+     color: #ffffff;
+ }
+
+ .counter-btn-primary:hover {
+     background-color: #2a2a2a;
+ }
+
+ .counter-btn-secondary {
+     background-color: #1a1a1a;
+     color: #cccccc;
+ }
+
+ .counter-btn-secondary:hover {
+     background-color: #242424;
+ }
